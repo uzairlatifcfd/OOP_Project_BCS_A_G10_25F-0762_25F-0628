@@ -82,11 +82,50 @@ The current game requires both clue words to be solved before accusing a suspect
 
 ### M. Uzair Latif
 
-[Describe actual completed modules and contributions.]
+Modules: 2, 3, 9, 10, 12, 13 and 14
+
+Game initialization and management.
+
+Character hierarchy and inheritance.
+
+Multiple and virtual inheritance to solve the diamond problem.
+
+Abstract classes and runtime polymorphism.
+
+Implementation of class relationships.
+
+Singleton GameEngine and main driver.
+
+Main menu and investigation menu.
+
+Detective credibility and turn management.
+
+Character interviews and location searches.
+
+Word formation, suspect accusation and winning/losing conditions.
 
 ### Hamna Zahid
+Modules: 1, 4, 5, 6, 7, 8 and 11
 
-[Describe actual completed modules and contributions.]
+Three-file structure, structures and enumerations.
+
+Dynamic memory allocation and deep copying.
+
+Implementation of Cottage and Scrabble board.
+
+TileRack and clue management system.
+
+File handling and random culprit profile loading.
+
+Leaderboard and game result storage.
+
+Custom exception handling.
+
+Generic DynamicArray template.
+
+Operator overloading and friend functions.
+
+Management of character, location and clue data files.
 
 ## Academic Project
 
